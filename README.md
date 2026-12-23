@@ -3,9 +3,9 @@
 Your GitHub contribution graph, but things break in it and it heals itself.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/heal-dark-small.svg">
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/heal-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/heal-dark-small.svg">
   <source media="(max-width: 600px)" srcset="https://imusmanmalik.github.io/mendgraph/heal-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/heal-dark.svg">
   <img alt="Contribution graph where days fail and grow back, followed by a rolling update across all weeks" src="https://imusmanmalik.github.io/mendgraph/heal-light.svg">
 </picture>
 
@@ -16,9 +16,9 @@ The outage picks a new spot every day.
 There's a second style, for people who'd miss the snake. It eats your year month by month and the days grow back behind it.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/snake-dark-small.svg">
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/snake-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/snake-dark-small.svg">
   <source media="(max-width: 600px)" srcset="https://imusmanmalik.github.io/mendgraph/snake-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://imusmanmalik.github.io/mendgraph/snake-dark.svg">
   <img alt="Contribution graph with a snake that eats days, which grow back behind it" src="https://imusmanmalik.github.io/mendgraph/snake-light.svg">
 </picture>
 
@@ -33,9 +33,9 @@ You need the repository that holds your profile README, the one named after your
 
 ```html
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://USER.github.io/USER/heal-dark-small.svg">
+  <source media="(min-width: 601px) and (prefers-color-scheme: dark)" srcset="https://USER.github.io/USER/heal-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://USER.github.io/USER/heal-dark-small.svg">
   <source media="(max-width: 600px)" srcset="https://USER.github.io/USER/heal-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://USER.github.io/USER/heal-dark.svg">
   <img alt="GitHub contribution graph of USER" src="https://USER.github.io/USER/heal-light.svg">
 </picture>
 ```
