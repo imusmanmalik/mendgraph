@@ -1,0 +1,33 @@
+name: mendgraph
+description: An animated GitHub contribution graph that breaks and heals itself
+author: imusmanmalik
+branding:
+  icon: activity
+  color: green
+inputs:
+  user:
+    description: GitHub user name
+    default: ${{ github.repository_owner }}
+  style:
+    description: heal, snake, or both as heal,snake
+    default: heal
+  seconds:
+    description: Length of one loop, 20 to 90. A higher number slows motion and text together.
+    default: "30"
+  output:
+    description: Directory for the SVG files
+    default: mendgraph
+  token:
+    description: Token that can read public data. The default job token is enough.
+    default: ${{ github.token }}
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.token }}
+        MENDGRAPH_USER: ${{ inputs.user }}
+        MENDGRAPH_STYLE: ${{ inputs.style }}
+        MENDGRAPH_SECONDS: ${{ inputs.seconds }}
+        MENDGRAPH_OUTPUT: ${{ inputs.output }}
+      run: python3 -I "$GITHUB_ACTION_PATH/mendgraph.py" --style "$MENDGRAPH_STYLE" --seconds "$MENDGRAPH_SECONDS" --output "$MENDGRAPH_OUTPUT" -- "$MENDGRAPH_USER"
